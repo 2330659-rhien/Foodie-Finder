@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodie Finder - Meal Search</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>🍽️ Foodie Finder</h1>
+        <p>Discover delicious meals from around the world!</p>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+
+        <section class="search-section">
+
+            <h2>Find Your Favorite Meal</h2>
+
+            <p>Search for meals by entering a meal name.</p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search meals... e.g. Chicken"
+                >
+
+                <button id="searchBtn">
+                    Search
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Message Section -->
+        <p id="message"></p>
+
+        <!-- Meal Results Section -->
+        <section id="mealContainer" class="meal-container">
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Foodie Finder | Powered by TheMealDB API</p>
+    </footer>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

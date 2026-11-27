@@ -1,0 +1,172 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8f0;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #ff6b35, #ff9f1c);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main Section */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* Search Section */
+.search-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search-section h2 {
+    font-size: 28px;
+    color: #e85d04;
+    margin-bottom: 12px;
+}
+
+.search-section p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 14px;
+    border: 2px solid #ff9f1c;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box button {
+    background: #e85d04;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #c94c00;
+}
+
+/* Message */
+#message {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 16px;
+    color: #e85d04;
+}
+
+/* Meal Cards */
+.meal-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.meal-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s;
+}
+
+.meal-card:hover {
+    transform: translateY(-6px);
+}
+
+.meal-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.meal-info {
+    padding: 18px;
+}
+
+.meal-info h3 {
+    color: #e85d04;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.meal-info p {
+    color: #666;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .meal-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .meal-container {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}
